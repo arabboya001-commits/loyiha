@@ -1,58 +1,106 @@
 <!doctype html>
 <html lang="uz">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="theme-color" content="#171125"><title>Bizning kichik olamimiz ✨</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7c9dc"><title>Farishtaning sehrli sayohati 🪽</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
-:root{--ink:#fff8f4;--muted:#c9bfd3;--pink:#ff8db3;--gold:#ffd78a}
-*{box-sizing:border-box}body{margin:0;min-height:100svh;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 50% -15%,#493056 0%,#21182d 42%,#11101c 100%);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.45;background-image:radial-gradient(1px 1px at 12% 19%,white 99%,transparent),radial-gradient(2px 2px at 81% 12%,#ffd78a 99%,transparent),radial-gradient(1px 1px at 72% 41%,white 99%,transparent),radial-gradient(1px 1px at 21% 68%,white 99%,transparent),radial-gradient(2px 2px at 91% 73%,#ff8db3 99%,transparent),radial-gradient(1px 1px at 45% 9%,white 99%,transparent);background-size:320px 310px}
-main{position:relative;max-width:520px;margin:auto;padding:28px 20px 36px;min-height:100svh;display:flex;flex-direction:column;align-items:center}
-.brand{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:#d9c5e4;margin:8px 0 26px}
-.moon{width:94px;height:94px;border-radius:50%;background:linear-gradient(145deg,#fff3ce,#f1bd83);box-shadow:0 0 32px #ffdfa455,0 0 90px #e79ec42b;display:grid;place-items:center;font-size:43px;margin-bottom:18px;animation:float 4s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-7px)}}
-h1{font:700 clamp(32px,9vw,43px)/1.08 'Playfair Display',serif;text-align:center;margin:0 0 12px;letter-spacing:-.5px}
-.lead{text-align:center;color:var(--muted);font-size:15px;line-height:1.6;margin:0 6px 24px}
-.card{width:100%;border:1px solid #ffffff20;background:linear-gradient(145deg,#ffffff12,#ffffff08);backdrop-filter:blur(16px);border-radius:24px;padding:22px 18px;box-shadow:0 18px 55px #07061066}
-.progress{height:5px;border-radius:9px;background:#ffffff18;overflow:hidden;margin:0 0 20px}.bar{height:100%;width:0;background:linear-gradient(90deg,#f79ac0,#ffe2a4);border-radius:9px;transition:width .4s}
-.qcount{font-size:12px;letter-spacing:1.5px;color:#e4b9ce;text-transform:uppercase;margin-bottom:9px}
-.question{font:600 23px/1.3 'Playfair Display',serif;margin:0 0 17px}
-.answers{display:grid;gap:10px}
-.answer{width:100%;text-align:left;border:1px solid #ffffff21;border-radius:15px;background:#ffffff0b;color:var(--ink);padding:14px 15px;font:500 15px/1.35 'DM Sans',sans-serif;cursor:pointer;transition:.2s;touch-action:manipulation}
-.answer:hover,.answer:focus-visible{border-color:#ff9bbf99;background:#ff9bbf1b;transform:translateY(-1px);outline:none}
-.answer:active{transform:scale(.985)}
-.foot{color:#a99db3;font-size:12px;text-align:center;margin:17px 0 0}
-button.primary{width:100%;border:0;border-radius:16px;background:linear-gradient(110deg,#ff9bbb,#ffc994);color:#35192a;font:700 16px 'DM Sans',sans-serif;padding:16px;cursor:pointer;box-shadow:0 8px 28px #fa8fb233;touch-action:manipulation}
-button.secondary{border:1px solid #ffffff30;color:#fff;background:#ffffff0a;border-radius:13px;padding:13px 15px;font:500 14px 'DM Sans',sans-serif;cursor:pointer}
-.center{text-align:center}.result-emoji{font-size:57px;margin:4px 0 10px}.result-title{font:700 29px 'Playfair Display',serif;margin:0 0 8px}.result-copy{color:var(--muted);line-height:1.65;margin:0 0 20px}.score{font:700 42px 'Playfair Display',serif;color:var(--gold);margin:6px}.hidden{display:none!important}
-.spark{position:fixed;pointer-events:none;font-size:20px;animation:pop 1.2s ease-out forwards}@keyframes pop{to{transform:translateY(-120px) rotate(25deg) scale(.4);opacity:0}}
-@media(min-height:850px){main{padding-top:45px}}
+:root{--ink:#59364f;--soft:#927489;--pink:#e985ad;--berry:#bd6694;--cream:#fffaf5}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;color:var(--ink);font-family:'DM Sans',sans-serif;background:linear-gradient(155deg,#fff5f7 0%,#fbe2ee 47%,#e8ddfb 100%);overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;pointer-events:none;border-radius:50%;filter:blur(2px);z-index:0}
+body:before{width:330px;height:330px;left:-160px;top:20%;background:#ffe3aa55}body:after{width:360px;height:360px;right:-190px;bottom:5%;background:#c6b5ff55}
+main{position:relative;z-index:1;max-width:520px;min-height:100svh;margin:auto;padding:22px 19px 32px;display:flex;flex-direction:column;align-items:center}
+.brand{font-size:11px;letter-spacing:2.3px;text-transform:uppercase;color:#a67b9a;margin:5px 0 15px}
+h1{font:700 clamp(32px,8vw,43px)/1.08 'Playfair Display',serif;text-align:center;margin:0 0 9px;color:#754c6c}
+.lead{text-align:center;color:var(--soft);font-size:14px;line-height:1.55;margin:0 5px 17px}
+.card{width:100%;border:1px solid #fff;background:#fffaf5d9;border-radius:25px;padding:20px 18px;box-shadow:0 15px 45px #a76e9320;backdrop-filter:blur(14px)}
+.hero{height:210px;width:100%;position:relative;overflow:hidden;border-radius:22px;margin:0 0 17px;background:linear-gradient(180deg,#b7dcf8,#f5d9ef 72%,#d4c3ec);box-shadow:inset 0 -25px 45px #fff8}
+.hero:after{content:"☁️     ☁️       ☁️";position:absolute;left:-10px;right:0;bottom:17px;font-size:35px;letter-spacing:8px;opacity:.8;white-space:nowrap}
+.sun{position:absolute;right:33px;top:23px;width:54px;height:54px;border-radius:50%;background:#fff0b0;box-shadow:0 0 35px #fff5bb}
+.angel{position:absolute;z-index:2;left:calc(50% - 53px);top:47px;width:106px;height:126px;animation:angelFloat 3s ease-in-out infinite;filter:drop-shadow(0 8px 8px #875c8b30)}
+@keyframes angelFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-11px) rotate(3deg)}}
+.fly{animation:flyAcross 1s cubic-bezier(.2,.7,.3,1) forwards!important}
+@keyframes flyAcross{0%{transform:translate(-20px,0) rotate(-5deg) scale(.92)}45%{transform:translate(65px,-54px) rotate(12deg) scale(1.08)}100%{transform:translate(210px,-13px) rotate(0) scale(.8);opacity:.2}}
+.intro .hero{height:214px}
+input{width:100%;height:54px;border:1.5px solid #efd4e2;border-radius:15px;padding:0 16px;background:#fff;color:#704b66;font:500 16px 'DM Sans',sans-serif;outline:none}
+input:focus{border-color:#d887ad;box-shadow:0 0 0 4px #eeb9d533}
+.primary{width:100%;border:0;border-radius:16px;background:linear-gradient(105deg,#e98cb1,#c98fcb 58%,#a895db);color:white;font:700 16px 'DM Sans',sans-serif;padding:16px 18px;cursor:pointer;box-shadow:0 8px 20px #b77aa83a;touch-action:manipulation;margin-top:11px;transition:transform .2s,filter .2s}
+.primary:active{transform:scale(.98)}.primary:hover{filter:saturate(1.1)}
+.tiny{text-align:center;color:#aa8fa4;font-size:12px;margin:12px 0 0}
+.hidden{display:none!important}
+.place{font:700 27px/1.2 'Playfair Display',serif;color:#754c6c;text-align:center;margin:1px 0 7px}
+.story{font-size:14px;line-height:1.6;text-align:center;color:#8d7188;margin:0 0 16px}
+.scene{height:225px;position:relative;overflow:hidden;border-radius:21px;margin-bottom:17px;display:grid;place-items:center;transition:background .7s}
+.scene:before,.scene:after{content:"";position:absolute;border-radius:50%;filter:blur(1px)}
+.scene .landmark{font-size:78px;position:relative;z-index:1;filter:drop-shadow(0 8px 10px #654b6a29);animation:landmark 4s ease-in-out infinite}
+@keyframes landmark{50%{transform:translateY(-8px) scale(1.03)}}
+.scene .miniangel{position:absolute;z-index:2;right:29px;top:40px;font-size:36px;animation:angelFloat 2.6s ease-in-out infinite}
+.scene[data-place="0"]{background:linear-gradient(#bde8f8,#f7d9e8 68%,#d4ecbc)}
+.scene[data-place="0"]:before{width:230px;height:70px;background:#ffffff9c;bottom:6px;left:-30px;box-shadow:210px 8px 0 #ffffff75,400px -2px 0 #ffffff80}
+.scene[data-place="1"]{background:linear-gradient(#f7c7dc,#ead8fa 57%,#c7a8e5)}
+.scene[data-place="1"]:before{width:250px;height:90px;background:#f5d4ed;bottom:-20px;left:-25px;box-shadow:160px -13px 0 #ffe0ed,330px 0 0 #dfbfea}
+.scene[data-place="2"]{background:linear-gradient(#f9d4d5,#ffd8b0 70%,#ddc4af)}
+.scene[data-place="2"]:before{width:280px;height:95px;background:#95c98b;bottom:-35px;left:-40px;box-shadow:205px -7px 0 #a7d495,380px -3px 0 #7fb77e}
+.scene[data-place="3"]{background:linear-gradient(#29294f,#776ba2 70%,#dcaec9)}
+.scene[data-place="3"]:before{width:285px;height:85px;background:#625986;bottom:-34px;left:-50px;box-shadow:200px -4px 0 #766999,400px 0 0 #504d79}
+.scene[data-place="3"] .landmark{filter:drop-shadow(0 0 20px #ffefa1)}
+.scene[data-place="4"]{background:linear-gradient(#f9dce9,#fff2d5 72%,#c5c4f5)}
+.scene[data-place="4"]:before{width:280px;height:78px;background:#f0cde2;bottom:-27px;left:-45px;box-shadow:200px -4px 0 #f7e1ef}
+.dots{position:absolute;inset:0;pointer-events:none}.dot{position:absolute;font-size:16px;animation:twinkle 2.4s infinite ease-in-out}.dot:nth-child(2n){animation-delay:.7s}
+@keyframes twinkle{50%{transform:translateY(-8px) scale(1.25);opacity:.5}}
+.travel-count{font-size:11px;letter-spacing:1.5px;text-align:center;text-transform:uppercase;color:#b58aa5;margin-bottom:8px}
+.progress{display:flex;justify-content:center;gap:6px;margin:0 0 13px}.pip{width:22px;height:5px;border-radius:9px;background:#eadce8}.pip.on{background:linear-gradient(90deg,#ed92b7,#b68bd4)}
+.end-emoji{font-size:50px;margin:0 0 7px}.end-title{font:700 29px 'Playfair Display',serif;margin:0 0 8px}.end-copy{text-align:center;color:#8d7188;line-height:1.7;font-size:14px;margin:0 0 17px}
+@media(max-height:750px){main{padding-top:14px}.brand{margin-bottom:9px}.hero{height:175px}.intro .hero{height:178px}.scene{height:190px}.lead{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body><main>
-<div class="brand">✦ faqat ikkimiz uchun ✦</div><div class="moon">🌙</div>
-<h1>Bizning kichik<br>olamimiz</h1><p class="lead">Bir-birimizni qay darajada yaxshi bilamiz? Shirin o‘yin boshlansin 💫</p>
-<section class="card" id="game">
-<div class="progress"><div class="bar" id="bar"></div></div>
-<div class="qcount" id="count"></div><h2 class="question" id="question"></h2>
-<div class="answers" id="answers"></div><p class="foot">Javobni tanla — keyingi savol ochiladi ✨</p>
+<div class="brand">✧ sehrli kichkina sarguzasht ✧</div>
+<section class="card intro" id="intro">
+<div class="hero"><div class="sun"></div>
+<svg class="angel" viewBox="0 0 120 140" aria-label="Qanotli kichkina farishta">
+<defs><linearGradient id="wing" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#ffd9ed"/></linearGradient><linearGradient id="dress" x2="0" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#efc9e5"/></linearGradient></defs>
+<ellipse cx="60" cy="17" rx="24" ry="6" fill="none" stroke="#ffe89a" stroke-width="4" opacity=".9"/>
+<path d="M48 62C31 24 2 38 19 67c9 15 22 16 34 17M72 62c17-38 46-24 29 5-9 15-22 16-34 17" fill="url(#wing)" stroke="#eac8e7" stroke-width="2"/>
+<path d="M49 57C37 48 31 36 30 26c13 2 22 12 30 27 8-15 17-25 30-27-1 10-7 22-19 31" fill="#fff8ff" opacity=".85"/>
+<path d="M39 100Q60 117 81 100l8 23H31z" fill="url(#dress)" stroke="#e6c5dd" stroke-width="2"/>
+<circle cx="60" cy="70" r="24" fill="#ffe1c9"/><path d="M37 70c0-20 13-30 26-25 12 4 20 16 17 31-6-2-11-8-13-15-9 8-18 11-30 9" fill="#80586f"/>
+<circle cx="52" cy="72" r="2.3" fill="#69465e"/><circle cx="68" cy="72" r="2.3" fill="#69465e"/><path d="M56 81q4 4 8 0" fill="none" stroke="#d77e9e" stroke-width="2" stroke-linecap="round"/>
+<circle cx="47" cy="79" r="4" fill="#f3a2af" opacity=".65"/><circle cx="73" cy="79" r="4" fill="#f3a2af" opacity=".65"/>
+<path d="M53 122l-4 10m18-10 4 10" stroke="#f1c7bb" stroke-width="5" stroke-linecap="round"/><path d="M48 132h-7m30 0h7" stroke="#d997b4" stroke-width="4" stroke-linecap="round"/>
+<path d="M60 92v9" stroke="#f4d788" stroke-width="4"/><path d="M60 88l2 4 4 .5-3 3 .7 4.5-3.7-2-3.7 2 .7-4.5-3-3 4-.5z" fill="#ffd973"/>
+</svg></div>
+<h1>Farishtaning<br>sehrli sayohati</h1>
+<p class="lead">Kichkina qanotli dugonang bilan bulutlar orasida sayr qil ✨</p>
+<label for="name" style="display:block;font-size:13px;color:#97768e;margin:0 0 7px 3px">Farishtachaning ismi</label>
+<input id="name" maxlength="20" autocomplete="off" placeholder="Masalan, Nilufar..." aria-label="Farishtachaning ismi">
+<button class="primary" id="start">Sayohatni boshlash 🪽</button>
+<p class="tiny">Bu sehrli olam faqat sen uchun 💗</p>
 </section>
-<section class="card center hidden" id="result"><div class="result-emoji">💞</div><div class="qcount">O‘YIN TUGADI</div><h2 class="result-title">Qanday chiroyli juftlik!</h2><div class="score" id="score"></div><p class="result-copy" id="copy"></p><button class="primary" id="share">Natijani unga yubor 💌</button><div style="height:10px"></div><button class="secondary" id="again">Yana o‘ynash ↻</button></section>
+<section class="card hidden" id="journey">
+<div class="travel-count" id="counter"></div><div class="progress" id="progress"></div>
+<div class="scene" id="scene" data-place="0"><div class="dots" id="dots"></div><span class="landmark" id="landmark"></span><span class="miniangel">🪽</span></div>
+<h2 class="place" id="place"></h2><p class="story" id="story"></p>
+<button class="primary" id="next">Keyingi manzilga uchamiz 🪽</button>
+<p class="tiny" id="tiny"></p>
+</section>
+<section class="card hidden" id="ending"><div class="end-emoji">💖🪽✨</div><h2 class="end-title" id="endTitle"></h2><p class="end-copy">Sen bilan bu sehrli sayohat yanada go‘zal bo‘ldi. Qanotlaring doim baxt va quvonch sari olib borsin! 💐</p><button class="primary" id="again">Yana sayr qilamiz 🌸</button></section>
 </main>
 <script>
-const qs=[
-{q:"Bizning uchrashuvimizni qaysi fasl eslatadi?",a:["🌸 Bahor — hammasi yangidan boshlangan","☀️ Yoz — iliq va quvnoq kunlar","🍂 Kuz — sokin va sehrli lahzalar","❄️ Qish — yurakka yaqin, unutilmas paytlar"]},
-{q:"U hozir yonimda bo‘lsa, eng avval nima qilardim?",a:["🤗 Mahkam quchoqlardim","😊 Ko‘zlariga qarab kulardim","💬 Uzoq gaplashib o‘tirardim","🍰 Birga shirinlik yerdik"]},
-{q:"Bizning kichkina baxtimiz qaysi?",a:["😂 Birga kulishimiz","🫶 Bir-birimizni tushunishimiz","💌 Shirin xabarlarimiz","✨ Birga orzu qilishimiz"]},
-{q:"Birga sayohatga chiqsak, qayerga boramiz?",a:["🌊 Dengiz bo‘yiga","🏔️ Tog‘larga","🌃 Chiroyli shaharga","🌙 Yulduzlarni tomosha qilishga"]},
-{q:"Menga aytmoqchi bo‘lgan eng shirin gaping qaysi?",a:["💗 Seni juda yaxshi ko‘raman","🥰 Sen bilan hamma narsa chiroyli","🌍 Sen mening eng sevimli insonimsan","♾️ Har kuni seni tanlayman"]}
+const stops=[
+{title:"Bulutlar bog‘i",emoji:"☁️",story:"Oppoq bulutlar ustida sakrab, yumshoq paxtadek osmonni tomosha qilamiz.",scene:0},
+{title:"Kamalak sharsharasi",emoji:"🌈",story:"Rang-barang kamalak sharsharasi ostida mitti yulduzchalar raqsga tushyapti.",scene:1},
+{title:"Gullar vodiysi",emoji:"🌷",story:"Atrofimizda pushti gullar ochilgan. Kapalaklar seni ko‘rib quvonib uchishyapti.",scene:2},
+{title:"Oy malikasi saroyi",emoji:"🏰",story:"Oy nuri bilan yaltiragan saroyda seni kichkina malika deb kutib olishadi.",scene:3},
+{title:"Yulduzlar ko‘li",emoji:"🌙",story:"Sayohatimizni yulduzlar aks etgan sokin ko‘l bo‘yida yakunlaymiz. Tilak tila, farishtajon!",scene:4}
 ];
-let i=0,chosen=[];
+let name="Farishta",step=0;
 const $=id=>document.getElementById(id);
-function render(){if(i>=qs.length){finish();return} $('count').textContent='SAVOL '+(i+1)+' / '+qs.length;$('bar').style.width=(i/qs.length*100)+'%';$('question').textContent=qs[i].q;$('answers').innerHTML='';qs[i].a.forEach((v,n)=>{let b=document.createElement('button');b.className='answer';b.textContent=v;b.onclick=()=>{chosen.push(n);spark();i++;render()};$('answers').appendChild(b)})}
-function spark(){for(let n=0;n<7;n++){let e=document.createElement('i');e.className='spark';e.textContent=['✨','💖','🌟'][n%3];e.style.left=(12+Math.random()*76)+'vw';e.style.top=(55+Math.random()*28)+'vh';document.body.append(e);setTimeout(()=>e.remove(),1250)}}
-function finish(){$('game').classList.add('hidden');$('result').classList.remove('hidden');$('bar').style.width='100%';let unique=new Set(chosen).size;$('score').textContent='💖  '+(5+unique*5)+'%';$('copy').textContent='Bu savollarning to‘g‘ri javobi yo‘q — eng chiroylisi, ularni birga gaplashish. Endi shu o‘yinni unga yuborib, javoblarini bilib ol 😊'}
-$('share').onclick=async()=>{let msg='Men “Bizning kichik olamimiz” o‘yinini o‘ynadim 🌙💞 Endi sening navbating! Javoblaringni tanla va oxiridagi “Natijani unga yubor” tugmasini bos 😊';if(navigator.share){try{await navigator.share({title:'Bizning kichik olamimiz 🌙',text:msg,url:location.href})}catch(e){}}else{await navigator.clipboard.writeText(msg+' '+location.href);$('share').textContent='Matn nusxalandi ✓'}};
-$('again').onclick=()=>{i=0;chosen=[];$('result').classList.add('hidden');$('game').classList.remove('hidden');render();scrollTo({top:0,behavior:'smooth'})};render();
+function paint(){const s=stops[step];$('counter').textContent='MANZIL '+(step+1)+' / '+stops.length;$('progress').innerHTML=stops.map((_,i)=>'<span class="pip '+(i<=step?'on':'')+'"></span>').join('');$('scene').dataset.place=s.scene;$('landmark').textContent=s.emoji;$('place').textContent=s.title;$('story').textContent=s.story;$('tiny').textContent=name+' bilan osmonlar yanada chiroyli 💕';$('next').textContent=step===stops.length-1?'Sehrli yakun 💖':'Keyingi manzilga uchamiz 🪽';$('dots').innerHTML=Array.from({length:9},(_,i)=>'<span class="dot" style="left:'+((i*37+11)%92)+'%;top:'+((i*23+9)%75)+'%;animation-delay:'+((i%4)*.4)+'s">'+(['✦','✧','✨','🌸'][i%4])+'</span>').join('')}
+$('start').onclick=()=>{name=$('name').value.trim()||'Farishta';$('intro').classList.add('hidden');$('journey').classList.remove('hidden');document.title=name+'ning sehrli sayohati 🪽';step=0;paint()};
+$('next').onclick=()=>{const a=$('landmark');a.classList.remove('fly');void a.offsetWidth;if(step<stops.length-1){a.classList.add('fly');setTimeout(()=>{step++;paint()},430)}else{$('journey').classList.add('hidden');$('ending').classList.remove('hidden');$('endTitle').textContent='Ajoyib sayohat, '+name+'!';burst()}};
+function burst(){for(let i=0;i<20;i++){const e=document.createElement('span');e.textContent=['💗','✨','🌸','🦋'][i%4];e.style.cssText='position:fixed;z-index:5;left:'+Math.random()*100+'vw;top:'+Math.random()*85+'vh;font-size:'+ (16+Math.random()*17)+'px;pointer-events:none;animation:twinkle 1.7s ease-in-out '+Math.random()+'s 2';document.body.append(e);setTimeout(()=>e.remove(),4000)}}
+$('again').onclick=()=>{$('ending').classList.add('hidden');$('intro').classList.remove('hidden');$('name').value=name;document.title='Farishtaning sehrli sayohati 🪽';window.scrollTo({top:0,behavior:'smooth'})};
+$('name').addEventListener('keydown',e=>{if(e.key==='Enter')$('start').click()});
 </script></body></html>
