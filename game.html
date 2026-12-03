@@ -68,7 +68,7 @@ const $=id=>document.getElementById(id),W=360,H=560,PH=86,PW=13,R=9;
 let peer=null,conn=null,role="host",myName="O‘yinchi",roomId="",started=false,serveAt=0,lastFrame=0,lastSend=0,keyUp=false,keyDown=false;
 let s={x:180,y:292,vx:0,vy:0,leftY:280,rightY:280,left:0,right:0,phase:"waiting",winner:""};
 const roomInLink=new URLSearchParams(location.hash.slice(1)).get("room");
-if(roomInLink){role="join";roomId=roomInLink;$('introText').textContent="Do‘stingiz sizni o‘yinga taklif qildi! Ismingizni yozing va birga o‘ynang 💞";$('startBtn').textContent="O‘yinga ulanish 💗";$('joinHint').textContent="Raketkangiz o‘ng tomonda bo‘ladi."}
+if(roomInLink){role="join";roomId=roomInLink;$('introText').textContent="Do‘stingiz sizni taklif qildi. Xona egasi o‘yinni ochiq tutib tursin! 💞";$('startBtn').textContent="O‘yinga ulanish 💗";$('joinHint').textContent="Raketkangiz o‘ng tomonda bo‘ladi."}
 const canvas=$('board'),ctx=canvas.getContext('2d');
 function status(v){$('status').textContent=v}
 function gameStatus(v){$('online').textContent=v}
@@ -84,7 +84,7 @@ peer.on("open",id=>{roomId=id;const url=location.origin+location.pathname+"#room
 peer.on("connection",c=>{if(conn){c.close();return}conn=c;wire(c,true)});
 }else{
 if(!makePeer())return;
-peer.on("open",()=>{conn=peer.connect(roomId,{reliable:true});wire(conn,false)});
+peer.on("open",()=>{conn=peer.connect(roomId,{reliable:true});wire(conn,false);setTimeout(()=>{if(!started&&role==="join"){status("Hali ulanmadik. Xona egasi avval oddiy linkdan xona ochsin.");$("startBtn").disabled=false;$("startBtn").textContent="Qayta urinish ↻"}},12000)});
 }
 };
 function wire(c,isHost){c.on("open",()=>{if(!isHost)enterGame(false);started=true;s.phase="play";s.vx=(isHost?1:-1)*190;s.vy=(Math.random()-.5)*170;gameStatus("● ONLAYN");$('overlay').classList.add('hidden');$('gameShare').classList.toggle('hidden',!isHost);$('controls').textContent=(role==="host"?"Chap":"O‘ng")+" raketka sizniki — barmog‘ingiz bilan yuqoriga-pastga suring. 7 ochko yutadi ✨";$('leftName').textContent=isHost?myName:"Raqib";$('rightName').textContent=isHost?"Raqib":myName;c.send({type:"hello",name:myName});if(isHost)broadcast()});
