@@ -87,7 +87,7 @@ if(!makePeer())return;
 peer.on("open",()=>{conn=peer.connect(roomId,{reliable:true});wire(conn,false)});
 }
 };
-function wire(c,isHost){c.on("open",()=>{started=true;s.phase="play";s.vx=(isHost?1:-1)*190;s.vy=(Math.random()-.5)*170;gameStatus("● ONLAYN");$('overlay').classList.add('hidden');$('gameShare').classList.toggle('hidden',!isHost);$('controls').textContent=(role==="host"?"Chap":"O‘ng")+" raketka sizniki — barmog‘ingiz bilan yuqoriga-pastga suring. 7 ochko yutadi ✨";$('leftName').textContent=isHost?myName:"Raqib";$('rightName').textContent=isHost?"Raqib":myName;c.send({type:"hello",name:myName});if(isHost)broadcast()});
+function wire(c,isHost){c.on("open",()=>{if(!isHost)enterGame(false);started=true;s.phase="play";s.vx=(isHost?1:-1)*190;s.vy=(Math.random()-.5)*170;gameStatus("● ONLAYN");$('overlay').classList.add('hidden');$('gameShare').classList.toggle('hidden',!isHost);$('controls').textContent=(role==="host"?"Chap":"O‘ng")+" raketka sizniki — barmog‘ingiz bilan yuqoriga-pastga suring. 7 ochko yutadi ✨";$('leftName').textContent=isHost?myName:"Raqib";$('rightName').textContent=isHost?"Raqib":myName;c.send({type:"hello",name:myName});if(isHost)broadcast()});
 c.on("data",m=>{if(m?.type==="hello"){if(isHost)$('rightName').textContent=m.name||"Do‘stingiz";else $('leftName').textContent=m.name||"Do‘stingiz"}
 else if(m?.type==="input"&&isHost)s.rightY=clamp(m.y*H,PH/2,H-PH/2);
 else if(m?.type==="state"&&!isHost){s={...s,...m.state};updateScore();if(s.phase==="over")showWinner()}});
