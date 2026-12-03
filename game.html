@@ -2,105 +2,127 @@
 <html lang="uz">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f7c9dc"><title>Farishtaning sehrli sayohati 🪽</title>
+<meta name="theme-color" content="#fbe9f2"><title>Ikki kishilik Ping Pong 💗</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js"></script>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
-:root{--ink:#59364f;--soft:#927489;--pink:#e985ad;--berry:#bd6694;--cream:#fffaf5}
-*{box-sizing:border-box}body{margin:0;min-height:100svh;color:var(--ink);font-family:'DM Sans',sans-serif;background:linear-gradient(155deg,#fff5f7 0%,#fbe2ee 47%,#e8ddfb 100%);overflow-x:hidden}
-body:before,body:after{content:"";position:fixed;pointer-events:none;border-radius:50%;filter:blur(2px);z-index:0}
-body:before{width:330px;height:330px;left:-160px;top:20%;background:#ffe3aa55}body:after{width:360px;height:360px;right:-190px;bottom:5%;background:#c6b5ff55}
-main{position:relative;z-index:1;max-width:520px;min-height:100svh;margin:auto;padding:22px 19px 32px;display:flex;flex-direction:column;align-items:center}
-.brand{font-size:11px;letter-spacing:2.3px;text-transform:uppercase;color:#a67b9a;margin:5px 0 15px}
-h1{font:700 clamp(32px,8vw,43px)/1.08 'Playfair Display',serif;text-align:center;margin:0 0 9px;color:#754c6c}
-.lead{text-align:center;color:var(--soft);font-size:14px;line-height:1.55;margin:0 5px 17px}
-.card{width:100%;border:1px solid #fff;background:#fffaf5d9;border-radius:25px;padding:20px 18px;box-shadow:0 15px 45px #a76e9320;backdrop-filter:blur(14px)}
-.hero{height:210px;width:100%;position:relative;overflow:hidden;border-radius:22px;margin:0 0 17px;background:linear-gradient(180deg,#b7dcf8,#f5d9ef 72%,#d4c3ec);box-shadow:inset 0 -25px 45px #fff8}
-.hero:after{content:"☁️     ☁️       ☁️";position:absolute;left:-10px;right:0;bottom:17px;font-size:35px;letter-spacing:8px;opacity:.8;white-space:nowrap}
-.sun{position:absolute;right:33px;top:23px;width:54px;height:54px;border-radius:50%;background:#fff0b0;box-shadow:0 0 35px #fff5bb}
-.angel{position:absolute;z-index:2;left:calc(50% - 53px);top:47px;width:106px;height:126px;animation:angelFloat 3s ease-in-out infinite;filter:drop-shadow(0 8px 8px #875c8b30)}
-@keyframes angelFloat{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-11px) rotate(3deg)}}
-.fly{animation:flyAcross 1s cubic-bezier(.2,.7,.3,1) forwards!important}
-@keyframes flyAcross{0%{transform:translate(-20px,0) rotate(-5deg) scale(.92)}45%{transform:translate(65px,-54px) rotate(12deg) scale(1.08)}100%{transform:translate(210px,-13px) rotate(0) scale(.8);opacity:.2}}
-.intro .hero{height:214px}
-input{width:100%;height:54px;border:1.5px solid #efd4e2;border-radius:15px;padding:0 16px;background:#fff;color:#704b66;font:500 16px 'DM Sans',sans-serif;outline:none}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Playfair+Display:wght@700&display=swap');
+:root{--ink:#512f48;--muted:#9e7b94;--pink:#ed8fb7;--lilac:#aa91d8;--cream:#fffafc}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 10% 8%,#fff9f1 0%,transparent 38%),radial-gradient(ellipse at 92% 88%,#e4ddff 0%,transparent 39%),linear-gradient(145deg,#fcecf4,#f6e5f1 56%,#f0eafe);overflow-x:hidden}
+body:before{content:"✦　　 ✧　　　 ✦　　　　 ✧";position:fixed;top:9%;left:-5%;width:110%;font-size:19px;color:#fff;letter-spacing:18px;opacity:.8;pointer-events:none;white-space:nowrap;animation:drift 18s linear infinite}
+@keyframes drift{to{transform:translateX(35px)}}
+main{position:relative;max-width:470px;min-height:100svh;margin:auto;padding:20px 18px max(22px,env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center}
+.brand{font-size:10px;font-weight:800;letter-spacing:2.6px;text-transform:uppercase;color:#a7809b;margin:2px 0 11px}
+h1{font:700 clamp(34px,9vw,43px)/1.04 'Playfair Display',serif;text-align:center;margin:0 0 9px;color:#754c6c;letter-spacing:-.5px}
+.lead{text-align:center;color:var(--muted);font-size:14px;line-height:1.55;margin:0 4px 17px}
+.panel{width:100%;border:1px solid #fff;background:#fffaf5db;border-radius:25px;padding:20px 18px;box-shadow:0 16px 45px #9e64921f;backdrop-filter:blur(16px)}
+.icon{height:105px;width:105px;border-radius:35px;display:grid;place-items:center;margin:0 auto 13px;background:linear-gradient(145deg,#fff2d5,#f8c7df 58%,#d9c7f8);box-shadow:inset 0 2px 6px #fff,0 12px 24px #bd83a72b;font-size:51px;transform:rotate(-4deg)}
+label{display:block;font-size:13px;color:#97768e;margin:0 0 7px 3px}
+input{width:100%;height:52px;border:1.5px solid #efd4e2;border-radius:15px;padding:0 15px;background:#fff;color:#704b66;font:500 16px 'DM Sans',sans-serif;outline:none}
 input:focus{border-color:#d887ad;box-shadow:0 0 0 4px #eeb9d533}
-.primary{width:100%;border:0;border-radius:16px;background:linear-gradient(105deg,#e98cb1,#c98fcb 58%,#a895db);color:white;font:700 16px 'DM Sans',sans-serif;padding:16px 18px;cursor:pointer;box-shadow:0 8px 20px #b77aa83a;touch-action:manipulation;margin-top:11px;transition:transform .2s,filter .2s}
+button{font-family:'DM Sans',sans-serif;cursor:pointer;touch-action:manipulation}
+.primary{width:100%;border:0;border-radius:16px;background:linear-gradient(105deg,#e98cb1,#c889c8 62%,#a58bd5);color:#fff;font-weight:800;font-size:16px;padding:15px 14px;box-shadow:0 8px 20px #b77aa83a;transition:transform .18s,filter .18s;margin-top:11px}
 .primary:active{transform:scale(.98)}.primary:hover{filter:saturate(1.1)}
-.tiny{text-align:center;color:#aa8fa4;font-size:12px;margin:12px 0 0}
+.share{width:100%;border:1px solid #e9c8db;border-radius:14px;padding:12px;background:#fff;color:#875b7d;font-weight:700;font-size:14px;margin-top:9px}
+.hint{text-align:center;color:#aa8fa4;font-size:12px;line-height:1.5;margin:12px 2px 0}.status{min-height:20px;color:#926c89;text-align:center;font-size:13px;font-weight:700;margin:10px 0 0}
 .hidden{display:none!important}
-.place{font:700 27px/1.2 'Playfair Display',serif;color:#754c6c;text-align:center;margin:1px 0 7px}
-.story{font-size:14px;line-height:1.6;text-align:center;color:#8d7188;margin:0 0 16px}
-.scene{height:225px;position:relative;overflow:hidden;border-radius:21px;margin-bottom:17px;display:grid;place-items:center;transition:background .7s}
-.scene:before,.scene:after{content:"";position:absolute;border-radius:50%;filter:blur(1px)}
-.scene .landmark{font-size:78px;position:relative;z-index:1;filter:drop-shadow(0 8px 10px #654b6a29);animation:landmark 4s ease-in-out infinite}
-@keyframes landmark{50%{transform:translateY(-8px) scale(1.03)}}
-.scene .miniangel{position:absolute;z-index:2;right:29px;top:40px;font-size:36px;animation:angelFloat 2.6s ease-in-out infinite}
-.scene[data-place="0"]{background:linear-gradient(#bde8f8,#f7d9e8 68%,#d4ecbc)}
-.scene[data-place="0"]:before{width:230px;height:70px;background:#ffffff9c;bottom:6px;left:-30px;box-shadow:210px 8px 0 #ffffff75,400px -2px 0 #ffffff80}
-.scene[data-place="1"]{background:linear-gradient(#f7c7dc,#ead8fa 57%,#c7a8e5)}
-.scene[data-place="1"]:before{width:250px;height:90px;background:#f5d4ed;bottom:-20px;left:-25px;box-shadow:160px -13px 0 #ffe0ed,330px 0 0 #dfbfea}
-.scene[data-place="2"]{background:linear-gradient(#f9d4d5,#ffd8b0 70%,#ddc4af)}
-.scene[data-place="2"]:before{width:280px;height:95px;background:#95c98b;bottom:-35px;left:-40px;box-shadow:205px -7px 0 #a7d495,380px -3px 0 #7fb77e}
-.scene[data-place="3"]{background:linear-gradient(#29294f,#776ba2 70%,#dcaec9)}
-.scene[data-place="3"]:before{width:285px;height:85px;background:#625986;bottom:-34px;left:-50px;box-shadow:200px -4px 0 #766999,400px 0 0 #504d79}
-.scene[data-place="3"] .landmark{filter:drop-shadow(0 0 20px #ffefa1)}
-.scene[data-place="4"]{background:linear-gradient(#f9dce9,#fff2d5 72%,#c5c4f5)}
-.scene[data-place="4"]:before{width:280px;height:78px;background:#f0cde2;bottom:-27px;left:-45px;box-shadow:200px -4px 0 #f7e1ef}
-.dots{position:absolute;inset:0;pointer-events:none}.dot{position:absolute;font-size:16px;animation:twinkle 2.4s infinite ease-in-out}.dot:nth-child(2n){animation-delay:.7s}
-@keyframes twinkle{50%{transform:translateY(-8px) scale(1.25);opacity:.5}}
-.travel-count{font-size:11px;letter-spacing:1.5px;text-align:center;text-transform:uppercase;color:#b58aa5;margin-bottom:8px}
-.progress{display:flex;justify-content:center;gap:6px;margin:0 0 13px}.pip{width:22px;height:5px;border-radius:9px;background:#eadce8}.pip.on{background:linear-gradient(90deg,#ed92b7,#b68bd4)}
-.end-emoji{font-size:50px;margin:0 0 7px}.end-title{font:700 29px 'Playfair Display',serif;margin:0 0 8px}.end-copy{text-align:center;color:#8d7188;line-height:1.7;font-size:14px;margin:0 0 17px}
-@media(max-height:750px){main{padding-top:14px}.brand{margin-bottom:9px}.hero{height:175px}.intro .hero{height:178px}.scene{height:190px}.lead{margin-bottom:12px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+.game{padding:15px 14px 16px}
+.gamehead{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.game-title{font:700 23px 'Playfair Display',serif;color:#744967}.online{font-size:11px;font-weight:800;color:#4f947c;background:#e8f7ee;padding:7px 10px;border-radius:99px;white-space:nowrap}
+.scoreline{display:flex;justify-content:center;align-items:center;gap:13px;margin:0 0 8px;font-weight:800;color:#704a68}
+.score{font:800 25px 'DM Sans',sans-serif;min-width:23px;text-align:center}.versus{font-size:10px;letter-spacing:1.6px;color:#bd91ac}
+.board-wrap{position:relative;touch-action:none;user-select:none}
+canvas{display:block;width:100%;height:auto;aspect-ratio:9/14;border-radius:20px;border:2px solid #fff;box-shadow:0 13px 31px #93668d24;touch-action:none;background:#fff9fd}
+.controls{font-size:11px;line-height:1.45;text-align:center;color:#9e8197;margin:9px 1px 0}
+.smallrow{display:flex;gap:8px;margin-top:11px}.smallrow button{flex:1}
+.secondary{border:1px solid #ead4e3;border-radius:13px;background:#fff;color:#815f79;font-weight:700;font-size:12px;padding:11px 8px}
+.overlay{position:absolute;inset:0;border-radius:20px;background:#55334e4d;display:grid;place-items:center;padding:20px;backdrop-filter:blur(3px)}
+.overlaybox{width:100%;background:#fffaf6f5;border:1px solid white;border-radius:20px;padding:21px 17px;text-align:center;box-shadow:0 12px 35px #59314b36}
+.overemoji{font-size:37px;margin-bottom:5px}.over-title{font:700 22px 'Playfair Display',serif;margin:0 0 7px;color:#704467}.over-copy{font-size:13px;line-height:1.55;color:#92748a;margin:0 0 10px}
+@media(max-height:720px){main{padding-top:11px}.brand{margin-bottom:7px}.icon{height:78px;width:78px;border-radius:28px;font-size:39px;margin-bottom:10px}.lead{margin-bottom:12px}.panel:not(.game){padding:15px 16px}.game{padding:11px}.controls{margin-top:6px}.smallrow{margin-top:7px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
 </style>
 </head>
 <body><main>
-<div class="brand">✧ sehrli kichkina sarguzasht ✧</div>
-<section class="card intro" id="intro">
-<div class="hero"><div class="sun"></div>
-<svg class="angel" viewBox="0 0 120 140" aria-label="Qanotli kichkina farishta">
-<defs><linearGradient id="wing" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#ffd9ed"/></linearGradient><linearGradient id="dress" x2="0" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#efc9e5"/></linearGradient></defs>
-<ellipse cx="60" cy="17" rx="24" ry="6" fill="none" stroke="#ffe89a" stroke-width="4" opacity=".9"/>
-<path d="M48 62C31 24 2 38 19 67c9 15 22 16 34 17M72 62c17-38 46-24 29 5-9 15-22 16-34 17" fill="url(#wing)" stroke="#eac8e7" stroke-width="2"/>
-<path d="M49 57C37 48 31 36 30 26c13 2 22 12 30 27 8-15 17-25 30-27-1 10-7 22-19 31" fill="#fff8ff" opacity=".85"/>
-<path d="M39 100Q60 117 81 100l8 23H31z" fill="url(#dress)" stroke="#e6c5dd" stroke-width="2"/>
-<circle cx="60" cy="70" r="24" fill="#ffe1c9"/><path d="M37 70c0-20 13-30 26-25 12 4 20 16 17 31-6-2-11-8-13-15-9 8-18 11-30 9" fill="#80586f"/>
-<circle cx="52" cy="72" r="2.3" fill="#69465e"/><circle cx="68" cy="72" r="2.3" fill="#69465e"/><path d="M56 81q4 4 8 0" fill="none" stroke="#d77e9e" stroke-width="2" stroke-linecap="round"/>
-<circle cx="47" cy="79" r="4" fill="#f3a2af" opacity=".65"/><circle cx="73" cy="79" r="4" fill="#f3a2af" opacity=".65"/>
-<path d="M53 122l-4 10m18-10 4 10" stroke="#f1c7bb" stroke-width="5" stroke-linecap="round"/><path d="M48 132h-7m30 0h7" stroke="#d997b4" stroke-width="4" stroke-linecap="round"/>
-<path d="M60 92v9" stroke="#f4d788" stroke-width="4"/><path d="M60 88l2 4 4 .5-3 3 .7 4.5-3.7-2-3.7 2 .7-4.5-3-3 4-.5z" fill="#ffd973"/>
-</svg></div>
-<h1>Farishtaning<br>sehrli sayohati</h1>
-<p class="lead">Kichkina qanotli dugonang bilan bulutlar orasida sayr qil ✨</p>
-<label for="name" style="display:block;font-size:13px;color:#97768e;margin:0 0 7px 3px">Farishtachaning ismi</label>
-<input id="name" maxlength="20" autocomplete="off" placeholder="Masalan, Nilufar..." aria-label="Farishtachaning ismi">
-<button class="primary" id="start">Sayohatni boshlash 🪽</button>
-<p class="tiny">Bu sehrli olam faqat sen uchun 💗</p>
+<div class="brand">✧ uzoqdan ham yonma-yon ✧</div>
+<section class="panel" id="lobby">
+<div class="icon">🏓</div><h1>Ping Pong<br>dueli</h1>
+<p class="lead" id="introText">Ikkingiz ikki telefonda o‘ynang. Xona oching va taklif linkini yuboring 💗</p>
+<label for="playerName">Ismingiz</label><input id="playerName" maxlength="18" autocomplete="nickname" placeholder="Ismingizni yozing">
+<button class="primary" id="startBtn">O‘yin xonasini ochish ✨</button>
+<button class="share hidden" id="lobbyShare">Taklif linkini ulashish 💌</button>
+<div class="status" id="status">Har kim o‘z raketkasini barmog‘i bilan suradi</div>
+<p class="hint" id="joinHint">Link olgan bo‘lsangiz, shu sahifani ochib “Ulanish”ni bosing.</p>
 </section>
-<section class="card hidden" id="journey">
-<div class="travel-count" id="counter"></div><div class="progress" id="progress"></div>
-<div class="scene" id="scene" data-place="0"><div class="dots" id="dots"></div><span class="landmark" id="landmark"></span><span class="miniangel">🪽</span></div>
-<h2 class="place" id="place"></h2><p class="story" id="story"></p>
-<button class="primary" id="next">Keyingi manzilga uchamiz 🪽</button>
-<p class="tiny" id="tiny"></p>
+<section class="panel game hidden" id="game">
+<div class="gamehead"><div class="game-title">PING <span style="color:#d987ad">♥</span> PONG</div><div class="online" id="online">● ULANMOQDA</div></div>
+<div class="scoreline"><span id="leftName">Siz</span><span class="score" id="leftScore">0</span><span class="versus">VS</span><span class="score" id="rightScore">0</span><span id="rightName">Do‘stingiz</span></div>
+<div class="board-wrap"><canvas id="board" width="360" height="560" aria-label="Onlayn ping pong maydoni"></canvas>
+<div class="overlay" id="overlay"><div class="overlaybox"><div class="overemoji" id="overEmoji">💌</div><h2 class="over-title" id="overTitle">Do‘stingizni kutyapmiz</h2><p class="over-copy" id="overCopy">Taklif linkini yuboring. U ulangach, o‘yin o‘zi boshlanadi!</p></div></div>
+</div>
+<p class="controls" id="controls">Raketkangizni yuqoriga-pastga suring. Birinchi bo‘lib 7 ochko olgan yutadi ✨</p>
+<div class="smallrow"><button class="secondary hidden" id="gameShare">Linkni yuborish 💌</button><button class="secondary" id="leave">Chiqish</button></div>
 </section>
-<section class="card hidden" id="ending"><div class="end-emoji">💖🪽✨</div><h2 class="end-title" id="endTitle"></h2><p class="end-copy">Sen bilan bu sehrli sayohat yanada go‘zal bo‘ldi. Qanotlaring doim baxt va quvonch sari olib borsin! 💐</p><button class="primary" id="again">Yana sayr qilamiz 🌸</button></section>
 </main>
 <script>
-const stops=[
-{title:"Bulutlar bog‘i",emoji:"☁️",story:"Oppoq bulutlar ustida sakrab, yumshoq paxtadek osmonni tomosha qilamiz.",scene:0},
-{title:"Kamalak sharsharasi",emoji:"🌈",story:"Rang-barang kamalak sharsharasi ostida mitti yulduzchalar raqsga tushyapti.",scene:1},
-{title:"Gullar vodiysi",emoji:"🌷",story:"Atrofimizda pushti gullar ochilgan. Kapalaklar seni ko‘rib quvonib uchishyapti.",scene:2},
-{title:"Oy malikasi saroyi",emoji:"🏰",story:"Oy nuri bilan yaltiragan saroyda seni kichkina malika deb kutib olishadi.",scene:3},
-{title:"Yulduzlar ko‘li",emoji:"🌙",story:"Sayohatimizni yulduzlar aks etgan sokin ko‘l bo‘yida yakunlaymiz. Tilak tila, farishtajon!",scene:4}
-];
-let name="Farishta",step=0;
-const $=id=>document.getElementById(id);
-function paint(){const s=stops[step];$('counter').textContent='MANZIL '+(step+1)+' / '+stops.length;$('progress').innerHTML=stops.map((_,i)=>'<span class="pip '+(i<=step?'on':'')+'"></span>').join('');$('scene').dataset.place=s.scene;$('landmark').textContent=s.emoji;$('place').textContent=s.title;$('story').textContent=s.story;$('tiny').textContent=name+' bilan osmonlar yanada chiroyli 💕';$('next').textContent=step===stops.length-1?'Sehrli yakun 💖':'Keyingi manzilga uchamiz 🪽';$('dots').innerHTML=Array.from({length:9},(_,i)=>'<span class="dot" style="left:'+((i*37+11)%92)+'%;top:'+((i*23+9)%75)+'%;animation-delay:'+((i%4)*.4)+'s">'+(['✦','✧','✨','🌸'][i%4])+'</span>').join('')}
-$('start').onclick=()=>{name=$('name').value.trim()||'Farishta';$('intro').classList.add('hidden');$('journey').classList.remove('hidden');document.title=name+'ning sehrli sayohati 🪽';step=0;paint()};
-$('next').onclick=()=>{const a=$('landmark');a.classList.remove('fly');void a.offsetWidth;if(step<stops.length-1){a.classList.add('fly');setTimeout(()=>{step++;paint()},430)}else{$('journey').classList.add('hidden');$('ending').classList.remove('hidden');$('endTitle').textContent='Ajoyib sayohat, '+name+'!';burst()}};
-function burst(){for(let i=0;i<20;i++){const e=document.createElement('span');e.textContent=['💗','✨','🌸','🦋'][i%4];e.style.cssText='position:fixed;z-index:5;left:'+Math.random()*100+'vw;top:'+Math.random()*85+'vh;font-size:'+ (16+Math.random()*17)+'px;pointer-events:none;animation:twinkle 1.7s ease-in-out '+Math.random()+'s 2';document.body.append(e);setTimeout(()=>e.remove(),4000)}}
-$('again').onclick=()=>{$('ending').classList.add('hidden');$('intro').classList.remove('hidden');$('name').value=name;document.title='Farishtaning sehrli sayohati 🪽';window.scrollTo({top:0,behavior:'smooth'})};
-$('name').addEventListener('keydown',e=>{if(e.key==='Enter')$('start').click()});
+const $=id=>document.getElementById(id),W=360,H=560,PH=86,PW=13,R=9;
+let peer=null,conn=null,role="host",myName="O‘yinchi",roomId="",started=false,serveAt=0,lastFrame=0,lastSend=0,keyUp=false,keyDown=false;
+let s={x:180,y:292,vx:0,vy:0,leftY:280,rightY:280,left:0,right:0,phase:"waiting",winner:""};
+const roomInLink=new URLSearchParams(location.hash.slice(1)).get("room");
+if(roomInLink){role="join";roomId=roomInLink;$('introText').textContent="Do‘stingiz sizni o‘yinga taklif qildi! Ismingizni yozing va birga o‘ynang 💞";$('startBtn').textContent="O‘yinga ulanish 💗";$('joinHint').textContent="Raketkangiz o‘ng tomonda bo‘ladi."}
+const canvas=$('board'),ctx=canvas.getContext('2d');
+function status(v){$('status').textContent=v}
+function gameStatus(v){$('online').textContent=v}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+function enterGame(waiting=false){$('lobby').classList.add('hidden');$('game').classList.remove('hidden');$('leftName').textContent=role==="host"?myName:"Raqib";$('rightName').textContent=role==="join"?myName:"Raqib";$('overlay').classList.remove('hidden');if(waiting){$('gameShare').classList.remove('hidden');$('overTitle').textContent="Do‘stingizni kutyapmiz";$('overCopy').textContent="Taklif linkini yuboring. U ulangach, o‘yin o‘zi boshlanadi!";$('online').textContent="● XONA TAYYOR"}draw()}
+function makePeer(){if(typeof Peer==="undefined"){status("Ulanish kutubxonasi yuklanmadi. Sahifani yangilab ko‘ring.");return null}peer=new Peer(undefined,{secure:true,debug:1});peer.on("error",e=>{status(e.type==="peer-unavailable"?"Bu taklif linki ishlamayapti. Yangi xona ochib ko‘ring.":"Ulanishda muammo bo‘ldi. Qayta urinib ko‘ring.");gameStatus("● ULANMADI")});peer.on("disconnected",()=>gameStatus("● QAYTA ULANMOQDA"));return peer}
+$('startBtn').onclick=()=>{
+myName=$('playerName').value.trim()||"Farishta";
+$('startBtn').disabled=true;status(role==="host"?"O‘yin xonasi ochilyapti…":"Do‘stingizga ulanmoqda…");
+if(role==="host"){
+if(!makePeer())return;
+peer.on("open",id=>{roomId=id;const url=location.origin+location.pathname+"#room="+encodeURIComponent(id);history.replaceState(null,"",url);$('lobbyShare').classList.remove('hidden');status("Xona tayyor — endi taklif linkini yuboring 💌");enterGame(true)});
+peer.on("connection",c=>{if(conn){c.close();return}conn=c;wire(c,true)});
+}else{
+if(!makePeer())return;
+peer.on("open",()=>{conn=peer.connect(roomId,{reliable:true});wire(conn,false)});
+}
+};
+function wire(c,isHost){c.on("open",()=>{started=true;s.phase="play";s.vx=(isHost?1:-1)*190;s.vy=(Math.random()-.5)*170;gameStatus("● ONLAYN");$('overlay').classList.add('hidden');$('gameShare').classList.toggle('hidden',!isHost);$('controls').textContent=(role==="host"?"Chap":"O‘ng")+" raketka sizniki — barmog‘ingiz bilan yuqoriga-pastga suring. 7 ochko yutadi ✨";$('leftName').textContent=isHost?myName:"Raqib";$('rightName').textContent=isHost?"Raqib":myName;c.send({type:"hello",name:myName});if(isHost)broadcast()});
+c.on("data",m=>{if(m?.type==="hello"){if(isHost)$('rightName').textContent=m.name||"Do‘stingiz";else $('leftName').textContent=m.name||"Do‘stingiz"}
+else if(m?.type==="input"&&isHost)s.rightY=clamp(m.y*H,PH/2,H-PH/2);
+else if(m?.type==="state"&&!isHost){s={...s,...m.state};updateScore();if(s.phase==="over")showWinner()}});
+c.on("close",()=>{started=false;s.phase="waiting";gameStatus("● ALOQA UZILDI");$('overlay').classList.remove('hidden');$('overTitle').textContent="Aloqa uzildi";$('overCopy').textContent="Do‘stingiz bilan aloqa uzildi. Yangi xona ochib, taklif yuboring."});
+c.on("error",()=>{gameStatus("● ULANMADI")})}
+function shareInvite(){const link=location.origin+location.pathname+"#room="+encodeURIComponent(roomId);const data={title:"Ping Pong dueli 🏓",text:"Men bilan onlayn ping-pong o‘yna! Ochib, ismingni yozib ulan 💗",url:link};if(navigator.share)navigator.share(data).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(link).then(()=>status("Taklif linki nusxalandi — Telegramga yuboring 💌")).catch(()=>window.prompt("Linkni nusxalang:",link));else window.prompt("Taklif linkini nusxalang:",link)}
+$('lobbyShare').onclick=shareInvite;$('gameShare').onclick=shareInvite;
+$('leave').onclick=()=>{if(conn)conn.close();if(peer)peer.destroy();location.href=location.pathname};
+function updateScore(){$('leftScore').textContent=s.left;$('rightScore').textContent=s.right}
+function showWinner(){const win=(s.winner==="left"&&role==="host")||(s.winner==="right"&&role==="join");$('overlay').classList.remove('hidden');$('overEmoji').textContent=win?"🏆":"💗";$('overTitle').textContent=win?"G‘alaba! Tabriklaymiz 🎉":"Zo‘r o‘yin bo‘ldi!";$('overCopy').textContent=win?"Siz "+myName+" bilan "+(s.left+s.right)+" ochkolik duelda yutdingiz!":"Yana bir o‘yin uchun do‘stingiz yangi xona ochsin."; }
+function inputY(clientY){const r=canvas.getBoundingClientRect(),n=clamp((clientY-r.top)/r.height,0,1);if(role==="host")s.leftY=n*H;else s.rightY=n*H;if(conn?.open&&role==="join")conn.send({type:"input",y:n})}
+canvas.addEventListener("pointerdown",e=>{canvas.setPointerCapture(e.pointerId);inputY(e.clientY)});
+canvas.addEventListener("pointermove",e=>{if(e.buttons||e.pointerType==="touch")inputY(e.clientY)});
+window.addEventListener("keydown",e=>{if(e.key==="ArrowUp"||e.key==="w"||e.key==="W"){keyUp=true;e.preventDefault()}if(e.key==="ArrowDown"||e.key==="s"||e.key==="S"){keyDown=true;e.preventDefault()}});
+window.addEventListener("keyup",e=>{if(e.key==="ArrowUp"||e.key==="w"||e.key==="W")keyUp=false;if(e.key==="ArrowDown"||e.key==="s"||e.key==="S")keyDown=false});
+function roundRect(x,y,w,h,r){ctx.beginPath();ctx.roundRect(x,y,w,h,r)}
+function draw(){ctx.clearRect(0,0,W,H);const bg=ctx.createLinearGradient(0,0,W,H);bg.addColorStop(0,"#fffafd");bg.addColorStop(.5,"#fff5fb");bg.addColorStop(1,"#f8f2ff");ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+ctx.save();ctx.strokeStyle="#d7b9d355";ctx.lineWidth=1;ctx.setLineDash([5,8]);ctx.beginPath();ctx.moveTo(W/2,78);ctx.lineTo(W/2,H-22);ctx.stroke();ctx.setLineDash([]);ctx.beginPath();ctx.arc(W/2,H/2,52,0,Math.PI*2);ctx.strokeStyle="#dfc7df66";ctx.stroke();ctx.restore();
+ctx.fillStyle="#f3dcea";ctx.font="16px sans-serif";ctx.textAlign="center";ctx.fillText("✦",W/2,56);
+const py1=clamp(s.leftY,PH/2,H-PH/2)-PH/2,py2=clamp(s.rightY,PH/2,H-PH/2)-PH/2;
+let g=ctx.createLinearGradient(0,py1,0,py1+PH);g.addColorStop(0,"#f3a7c7");g.addColorStop(1,"#df75a7");ctx.shadowColor="#d279a455";ctx.shadowBlur=14;ctx.fillStyle=g;roundRect(18,py1,PW,PH,8);ctx.fill();
+g=ctx.createLinearGradient(0,py2,0,py2+PH);g.addColorStop(0,"#c3b3ed");g.addColorStop(1,"#9882d1");ctx.fillStyle=g;roundRect(W-18-PW,py2,PW,PH,8);ctx.fill();ctx.shadowBlur=0;
+ctx.beginPath();ctx.arc(s.x,s.y,R,0,Math.PI*2);ctx.fillStyle="#fff";ctx.shadowColor="#e39ac4";ctx.shadowBlur=16;ctx.fill();ctx.shadowBlur=0;ctx.beginPath();ctx.arc(s.x,s.y,3.2,0,Math.PI*2);ctx.fillStyle="#f0a3c2";ctx.fill();
+ctx.textAlign="center";ctx.font="12px 'DM Sans',sans-serif";ctx.fillStyle="#b18ba8";ctx.fillText("♡",W/2, H-7)}
+function physics(now){requestAnimationFrame(physics);if(!lastFrame)lastFrame=now;let dt=Math.min((now-lastFrame)/1000,.035);lastFrame=now;
+if(role==="host"&&started&&s.phase==="play"){if(keyUp)s.leftY-=400*dt;if(keyDown)s.leftY+=400*dt;s.leftY=clamp(s.leftY,PH/2,H-PH/2);s.x+=s.vx*dt;s.y+=s.vy*dt;
+if(s.y<R+4){s.y=R+4;s.vy=Math.abs(s.vy)}if(s.y>H-R-4){s.y=H-R-4;s.vy=-Math.abs(s.vy)}
+if(s.vx<0&&s.x-R<31&&s.x>17&&Math.abs(s.y-s.leftY)<PH/2+R){s.x=31+R;s.vx=Math.min(Math.abs(s.vx)*1.045,420);s.vy+=(s.y-s.leftY)*2.25}
+if(s.vx>0&&s.x+R>W-31&&s.x<W-17&&Math.abs(s.y-s.rightY)<PH/2+R){s.x=W-31-R;s.vx=-Math.min(Math.abs(s.vx)*1.045,420);s.vy+=(s.y-s.rightY)*2.25}
+if(s.x<-R){s.right++;point("left")}else if(s.x>W+R){s.left++;point("right")}
+updateScore();if(conn?.open&&now-lastSend>35){broadcast();lastSend=now}}
+if(role==="join"&&started&&(keyUp||keyDown)){s.rightY=clamp(s.rightY+(keyDown?1:-1)*400*dt,PH/2,H-PH/2);if(conn?.open&&now-lastSend>35){conn.send({type:"input",y:s.rightY/H});lastSend=now}}
+draw()}
+function point(serveTo){if(s.left>=7||s.right>=7){s.phase="over";s.winner=s.left>=7?"left":"right";showWinner();broadcast();return}
+s.phase="point";s.x=W/2;s.y=H/2;s.vx=s.vy=0;serveAt=performance.now()+1050;setTimeout(()=>{if(role==="host"&&started&&s.phase==="point"){s.phase="play";s.vx=serveTo==="right"?200:-200;s.vy=(Math.random()-.5)*185}},1080)}
+function broadcast(){if(conn?.open)conn.send({type:"state",state:{x:s.x,y:s.y,vx:s.vx,vy:s.vy,leftY:s.leftY,rightY:s.rightY,left:s.left,right:s.right,phase:s.phase,winner:s.winner}})}
+requestAnimationFrame(physics);
 </script></body></html>
